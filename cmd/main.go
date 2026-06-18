@@ -19,6 +19,12 @@ func main() {
 	}
 	fmt.Println("Берем 5 карт...")
 	fmt.Print(cards)
+	fmt.Println("Проверяем комбинацию...")
+	hand:= domain.Evaluate5(cards)
+	fmt.Println(hand)
+
+
+	
 	fmt.Print(deck.Remaining())
 	fmt.Println("остаток колоды")
 	deck.Print()
