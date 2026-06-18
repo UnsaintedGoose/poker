@@ -5,7 +5,7 @@ type HandCategory int8
 const (
     HighCard HandCategory = iota  // 0 — старшая карта
     Pair                          // 1 — пара
-    TwoPair                       // 2 — две пары
+    TwoPairs                      // 2 — две пары
     ThreeOfAKind                  // 3 — тройка
     Straight                      // 4 — стрит
     Flush                         // 5 — флеш
